@@ -1,0 +1,32 @@
+GenAI (Generative AI) is a type of AI that can create new content eg. text, images etc from existing data
+
+GenAI is under Deep Learning Algorithms
+
+Impact Areas of GenAI
+- Customer Support of Companies 
+- Content Creations
+- Educations and Knowlegde 
+- Software Development 😭
+
+We need foundational model (LLMs) for any GenAI to work
+- Building a foundational model is just stupid cause we don't have any resources for that (Builder's Side)
+- So we use OpenAI and Google or whatever's LLM (User's Side)
+
+Builder's Perspective: (making LLM and deploying them):
+- Transformer Architecture
+- Types of Transformer
+- Pretraining
+- Optimization
+- Finetuning
+- Evaluation
+- Deployment
+
+User's Perspective: (using LLMs for our buildin our own apps)
+- Buidling Basic Apps using LLMs (using LangChain, Ollama)
+- Prompt Engineering
+- RAG (training an LLM with our personal data)
+- Fine Tuning
+- Agents (Agentic AI)
+- LLMOps (Deployment)
+- Misc (Multimodel (LLLM), Stable Diffusion etc...)
+
